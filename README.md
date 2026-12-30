@@ -2,7 +2,7 @@
 
 **Entry-Level Cybersecurity Analyst** | Saint Paul, MN
 
-I am a hands-on cybersecurity and IT professional building practical skills in network security, Active Directory administration, and intrusion detection. I hold CompTIA Security+ (SY0-701), CompTIA A+, Google Cybersecurity, and Cisco networking credentials, and I bring real-world troubleshooting experience from K-12 IT support alongside documentation and analytical rigor from case management.
+I am a hands-on cybersecurity and IT professional building practical skills in network security, Active Directory administration, and intrusion detection. I hold CompTIA Security+ (SY0-701), Google Cybersecurity, and Cisco networking credentials, and I bring real-world troubleshooting experience from K-12 IT support alongside documentation and analytical rigor from case management.
 
 ---
 
