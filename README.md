@@ -1,4 +1,4 @@
-# Hi, I'm Tiwonge Kafera 👋
+# Hi, I'm Tiwonge Kafera 
 
 **Entry-Level Cybersecurity Analyst** | Saint Paul, MN
 
